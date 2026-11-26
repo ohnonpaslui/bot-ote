@@ -1,5 +1,5 @@
 {
-  "capital": 1259.18,
+  "capital": 1281.38,
   "instruments": {
     "EURUSD=X": 62,
     "GBPUSD=X": 56,
@@ -53,7 +53,7 @@
     "CT=F": 60,
     "CC=F": 50,
     "OJ=F": 62,
-    "ZN=F": 63,
+    "ZN=F": 64,
     "ZB=F": 59,
     "ZF=F": 49,
     "ZT=F": 35,
@@ -66,7 +66,7 @@
     "BNB-USD": 21,
     "LTC-USD": 55
   },
-  "clos": 59,
-  "gagnants": 29,
+  "clos": 60,
+  "gagnants": 30,
   "demarre": "2026-08-13T10:07:57.122612+00:00"
 }

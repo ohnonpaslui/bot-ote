@@ -1,5 +1,5 @@
 {
-  "capital": 1254.99,
+  "capital": 1241.92,
   "instruments": {
     "EURUSD=X": 62,
     "GBPUSD=X": 56,
@@ -11,7 +11,7 @@
     "EURGBP=X": 71,
     "EURJPY=X": 59,
     "GBPJPY=X": 62,
-    "EURCHF=X": 66,
+    "EURCHF=X": 67,
     "AUDJPY=X": 74,
     "CADJPY=X": 53,
     "CHFJPY=X": 63,
@@ -50,7 +50,7 @@
     "ZM=F": 48,
     "KC=F": 51,
     "SB=F": 53,
-    "CT=F": 60,
+    "CT=F": 59,
     "CC=F": 50,
     "OJ=F": 62,
     "ZN=F": 63,
@@ -66,7 +66,7 @@
     "BNB-USD": 21,
     "LTC-USD": 55
   },
-  "clos": 62,
+  "clos": 63,
   "gagnants": 30,
   "demarre": "2026-08-13T10:07:57.122612+00:00"
 }

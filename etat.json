@@ -1,5 +1,5 @@
 {
-  "capital": 1261.98,
+  "capital": 1248.95,
   "instruments": {
     "EURUSD=X": 62,
     "GBPUSD=X": 56,
@@ -28,7 +28,7 @@
     "AUDNZD=X": 63,
     "CADCHF=X": 60,
     "NZDCAD=X": 61,
-    "NZDCHF=X": 60,
+    "NZDCHF=X": 61,
     "GC=F": 64,
     "SI=F": 47,
     "HG=F": 56,
@@ -66,7 +66,7 @@
     "BNB-USD": 21,
     "LTC-USD": 55
   },
-  "clos": 64,
+  "clos": 65,
   "gagnants": 31,
   "demarre": "2026-08-13T10:07:57.122612+00:00"
 }
